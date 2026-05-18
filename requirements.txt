@@ -1,0 +1,8 @@
+# Runtime dependencies for this project.
+#
+# The Tkinter GUI uses only Python standard-library modules.
+# The legacy CLI script still requires the packages below.
+
+aiohttp>=3.9,<4
+requests>=2.31,<3
+tqdm>=4.66,<5
