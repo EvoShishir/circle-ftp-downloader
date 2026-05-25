@@ -44,7 +44,7 @@ def format_bytes(size):
     value = float(size)
     for unit in units:
         if value < 1024 or unit == units[-1]:
-            return f"{value:.1f} {unit}"
+            return f"{value:.2f} {unit}"
         value /= 1024
 
     return f"{size} B"
